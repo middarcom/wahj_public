@@ -1,0 +1,1 @@
+import{i as o}from"./index-ChbtJRw4.js";import{al as t}from"./vendor-C88Z2Tw2.js";const p=t("div")(({theme:e})=>({backgroundColor:e.palette.mode===o.DARK?e.palette.background.default:e.palette.grey[100],minHeight:"100vh"}));export{p as A};
